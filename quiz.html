@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#031A24">
+<title>Teste gratuito | Ansiedade Zero</title>
+<meta name="claude:search" content="Teste gratuito do Ansiedade Zero, da Vitae&amp;Med. Treze perguntas rápidas sobre pensamentos, sono, corpo e rotina, uma pausa para respirar e uma análise que mostra o nome do padrão de ansiedade da pessoa, o nível dos sinais e um mapa por área, antes de levar à página do programa. Visual de mar em azul-petróleo e turquesa, com cartões grandes e barra de progresso.">
+<meta name="description" content="Faça o teste gratuito do Ansiedade Zero e descubra o nome do seu padrão de ansiedade.">
+<script>document.documentElement.className+=' js'</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5.3.1/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/anton@5.3.1/index.css">
+
+<!-- PIXEL DO META / GOOGLE TAG: cole aqui -->
+
+<style>
+:root{color-scheme:dark;--bg:#031A24;--bg2:#052330;--ln:rgba(120,230,230,.14);--ln2:rgba(120,230,230,.3);--aq:#34E3D2;--txt:#EAF7F6;--mut:#8FAAB2;--grad:linear-gradient(100deg,#45EBD8 0%,#14B6CB 100%);--hl:linear-gradient(100deg,#5BF2DF,#86DAFF);--warm:#FFB27A;--hot:#FF5E4D;--hotg:linear-gradient(100deg,#FF8A5C 0%,#FF4D5E 100%);--dp:'Anton',Impact,'Arial Narrow',sans-serif;--ease:cubic-bezier(.16,1,.3,1);--font:'Plus Jakarta Sans Variable','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{font-family:var(--font);font-weight:500;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh;min-height:100svh}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--aq);outline-offset:3px;border-radius:12px}
+[tabindex="-1"]:focus{outline:none}
+.hl{padding:.12em 0 .06em;background:var(--hl);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;width:100%;max-width:460px;min-height:62px;padding:0 8px 0 26px;border-radius:999px;background:var(--grad);color:#03222A;font-weight:800;font-size:14.5px;letter-spacing:.07em;text-transform:uppercase;position:relative;overflow:hidden;isolation:isolate;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 46px -10px rgba(40,215,210,.6);transition:transform .3s var(--ease)}
+.btn::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.2s ease-in-out infinite;z-index:-1}
+@keyframes shine{0%,62%{left:-60%}100%{left:130%}}
+.btn i{flex:0 0 46px;height:46px;border-radius:50%;background:#03222A;display:grid;place-items:center}
+.btn i svg{width:18px;height:18px;stroke:var(--aq);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.micro{font-size:13px;color:var(--mut);margin-top:14px}
+.eye{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--aq)}
+.eye::before{content:"";width:24px;height:1px;background:currentColor;box-shadow:0 0 8px currentColor}
+@keyframes fin{from{opacity:0;transform:translateY(16px)}}
+@keyframes drift{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* fundo de mar */
+.sea{position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 50% at 50% 0,#0B3B4E 0%,transparent 70%),var(--bg);overflow:hidden}
+.sea .waves{position:absolute;left:0;right:0;bottom:0;height:26%}
+.sea i{position:absolute;left:0;bottom:0;width:200%;height:var(--h);background-repeat:repeat-x;background-size:50% 100%;animation:drift var(--d) linear infinite;opacity:var(--o)}
+
+/* topo */
+.top{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(safe-area-inset-top)) 18px 10px;background:linear-gradient(180deg,rgba(3,26,36,.97) 60%,rgba(3,26,36,.75) 85%,transparent)}
+.bar{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:12px;min-height:44px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:.2em;font-size:13.5px;text-transform:uppercase;white-space:nowrap}
+.logo b{color:var(--aq);letter-spacing:0}
+.logo svg{width:20px;height:20px}
+.back{width:44px;height:44px;border-radius:50%;border:1px solid var(--ln2);display:grid;place-items:center;flex:none;visibility:hidden}
+.back svg{width:18px;height:18px;stroke:var(--txt);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.back.on{visibility:visible}
+.pwrap{flex:1;display:none}
+.pwrap.on{display:block}
+.pinfo{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--mut);margin-bottom:6px}
+.pinfo b{color:var(--aq)}
+.ptrack{height:8px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.pfill{height:100%;width:0;border-radius:inherit;background:var(--grad);box-shadow:0 0 14px rgba(52,227,210,.7);transition:width .6s var(--ease)}
+.logo.hide{display:none}
+
+/* telas */
+.app{max-width:640px;margin:0 auto;padding:calc(92px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.scr{animation:fin .6s var(--ease) both;flex:1;display:flex;flex-direction:column}
+.scr.out{animation:out .25s ease both}
+@keyframes out{to{opacity:0;transform:translateY(-10px)}}
+
+/* intro */
+.intro{text-align:center;justify-content:center}
+.intro .badge{align-self:center;display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 8px;border-radius:999px;border:1px solid var(--ln2);background:rgba(3,26,36,.55);font-size:13px;font-weight:600}
+.intro .badge b{padding:4px 10px;border-radius:999px;background:var(--grad);color:#03222A;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.intro h1{margin-top:22px;font-size:clamp(2.2rem,8.6vw,3.4rem);font-weight:800;letter-spacing:-.045em;line-height:1.04}
+.intro p.lead{margin:18px auto 0;max-width:470px;color:#C3D8DB;font-size:17px}
+.areas{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:24px}
+.areas li{padding:8px 14px;border-radius:999px;border:1px solid var(--ln);background:rgba(7,44,57,.6);font-size:13.5px;font-weight:700}
+.intro .go{margin:34px auto 0}
+.doc{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:30px;text-align:left}
+.doc img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid var(--aq)}
+.doc b{display:block;font-size:14px}
+.doc span{font-size:12.5px;color:var(--mut)}
+
+/* pergunta */
+.q h2{font-size:clamp(1.55rem,6vw,2.2rem);font-weight:800;letter-spacing:-.035em;line-height:1.14;margin-top:8px}
+.q .hint{color:var(--mut);font-size:14.5px;margin-top:10px}
+.opts{display:grid;gap:10px;margin-top:26px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:14px 18px;border-radius:18px;border:1px solid var(--ln);background:linear-gradient(180deg,rgba(9,52,66,.75),rgba(4,30,40,.75));text-align:left;font-weight:700;font-size:16px;letter-spacing:-.01em;line-height:1.3;transition:border-color .25s,background .25s,transform .25s var(--ease);animation:fin .5s var(--ease) both;animation-delay:calc(var(--i)*.05s + .1s)}
+.opt:hover{border-color:var(--ln2)}
+.opt:active{transform:scale(.985)}
+.opt .k{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--ln2);font-size:13px;font-weight:800;color:var(--aq)}
+.opt .lv{flex:0 0 34px;height:22px;display:flex;align-items:flex-end;gap:3px}
+.opt .lv span{flex:1;border-radius:2px;background:rgba(255,255,255,.14)}
+.opt .lv span:nth-child(1){height:30%}.opt .lv span:nth-child(2){height:55%}.opt .lv span:nth-child(3){height:78%}.opt .lv span:nth-child(4){height:100%}
+.opt .lv span.on{background:var(--aq);box-shadow:0 0 8px rgba(52,227,210,.7)}
+.opt.sel{border-color:var(--aq);background:linear-gradient(180deg,rgba(52,227,210,.22),rgba(18,180,201,.1));box-shadow:0 0 0 1px var(--aq),0 10px 30px -10px rgba(52,227,210,.6)}
+.opt.sel .k{background:var(--aq);color:#03222A}
+.qfoot{margin-top:auto;padding-top:26px;text-align:center;font-size:12.5px;color:var(--mut)}
+
+/* pausa */
+.pause{text-align:center;justify-content:center}
+.pause h2{font-size:clamp(1.9rem,7.4vw,2.8rem);font-weight:800;letter-spacing:-.04em;line-height:1.08;margin-top:14px}
+.pause p{color:#C3D8DB;margin:14px auto 0;max-width:420px;font-size:16.5px}
+.blob{width:min(56vw,220px);aspect-ratio:1;margin:34px auto 0;border-radius:50%;background:radial-gradient(circle at 38% 32%,rgba(255,255,255,.5),rgba(120,240,230,.32) 30%,rgba(18,180,201,.16) 62%,rgba(18,180,201,.04) 72%);box-shadow:0 0 0 1px var(--ln2),0 0 80px -10px rgba(52,227,210,.6);animation:bre 8s ease-in-out infinite;display:grid;place-items:center;font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+@keyframes bre{0%,100%{transform:scale(.82)}50%{transform:scale(1.08)}}
+.pause .btn{margin:34px auto 0}
+.fact{margin-top:30px;padding:20px 22px;border-radius:20px;border:1px solid var(--ln2);background:linear-gradient(135deg,rgba(52,227,210,.12),rgba(18,180,201,.04));text-align:left;font-weight:700;font-size:16.5px;line-height:1.45}
+.fact small{display:block;margin-top:8px;font-weight:500;font-size:12.5px;color:var(--mut)}
+
+/* nome */
+.name input{width:100%;margin-top:26px;min-height:62px;padding:0 22px;border-radius:18px;border:1px solid var(--ln2);background:rgba(4,30,40,.8);color:var(--txt);font:inherit;font-size:18px;font-weight:700;outline:none}
+.name input:focus{border-color:var(--aq);box-shadow:0 0 0 3px rgba(52,227,210,.2)}
+.name .btn{margin-top:18px}
+.skip{display:block;margin:14px auto 0;font-size:14px;color:var(--mut);text-decoration:underline;text-underline-offset:4px;padding:8px}
+
+/* análise */
+.load{text-align:center;justify-content:center}
+.ring{position:relative;width:180px;height:180px;margin:0 auto}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .t{fill:none;stroke:rgba(255,255,255,.08);stroke-width:6}
+.ring .p{fill:none;stroke:url(#rg);stroke-width:6;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(52,227,210,.7))}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:40px;font-weight:800;letter-spacing:-.04em}
+.load h2{margin-top:28px;font-size:clamp(1.5rem,6vw,2rem);font-weight:800;letter-spacing:-.035em}
+.steps{list-style:none;max-width:340px;margin:24px auto 0;text-align:left}
+.steps li{display:flex;align-items:center;gap:12px;padding:10px 0;color:var(--mut);font-weight:700;transition:color .3s}
+.steps li i{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ln2);display:grid;place-items:center;flex:none;transition:background .3s,border-color .3s}
+.steps li i svg{width:12px;height:12px;stroke:#03222A;fill:none;stroke-width:3;opacity:0}
+.steps li.ok{color:var(--txt)}
+.steps li.ok i{background:var(--aq);border-color:var(--aq)}
+.steps li.ok i svg{opacity:1}
+
+/* resultado */
+.res{gap:0}
+.res .who{font-size:15px;color:#C3D8DB;font-weight:700}
+.res h1{font-family:var(--dp);font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,16vw,5.4rem);letter-spacing:.005em;line-height:.92;margin-top:10px}
+.res .tag{margin-top:14px;font-size:17.5px;color:#D5E7EA;font-weight:600;line-height:1.45}
+.box{margin-top:16px;padding:22px 20px;border-radius:22px;border:1px solid var(--ln);background:linear-gradient(180deg,rgba(9,52,66,.75),rgba(4,30,40,.75));animation:fin .7s var(--ease) both}
+.box h3{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+.gauge{display:flex;align-items:center;gap:18px}
+.gauge svg{flex:0 0 132px;height:76px;overflow:visible}
+.gauge .lvl{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.gauge .lvl small{display:block;font-size:13px;color:var(--mut);font-weight:600;letter-spacing:0;margin-top:6px}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;align-items:center;gap:10px;font-size:14.5px;font-weight:700}
+.row .tr{height:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.row .fl{height:100%;width:0;border-radius:inherit;background:var(--grad);transition:width 1.2s var(--ease)}
+.row .fl.hi{background:var(--hotg)}
+.row em{font-style:normal;text-align:right;color:var(--mut)}
+.box p{color:#C3D8DB;font-size:16px}
+.box p+p{margin-top:10px}
+.box .big{color:var(--txt);font-weight:800;font-size:18px;letter-spacing:-.02em}
+.care{margin-top:16px;padding:16px 18px;border-radius:18px;border:1px solid rgba(255,178,122,.35);background:rgba(255,178,122,.08);font-size:14.5px;color:#F3DCCB}
+.no{margin-top:16px;padding:20px;border-radius:22px;border:1px solid rgba(255,94,77,.35);background:linear-gradient(180deg,rgba(60,22,24,.5),rgba(4,30,40,.7))}
+.no h3{font-family:var(--dp);font-weight:400;text-transform:uppercase;font-size:24px;letter-spacing:.01em;color:var(--hot)}
+.no ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.no li{padding:7px 12px;border-radius:999px;background:rgba(255,94,77,.12);color:#D9C2BF;font-weight:700;font-size:14px;text-decoration:line-through;text-decoration-color:var(--hot);text-decoration-thickness:2px}
+.no p{margin-top:12px;color:#E3D3D0;font-weight:700}
+.drq{display:flex;gap:14px;align-items:flex-start;margin:22px auto 0;max-width:480px;padding:18px;border-radius:20px;border:1px solid var(--ln2);background:rgba(7,44,57,.7);text-align:left}
+.drq img{flex:0 0 56px;width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--aq)}
+.drq q{display:block;font-weight:700;font-size:16px;line-height:1.4;quotes:none}
+.drq small{display:block;margin-top:8px;font-size:12.5px;color:var(--mut)}
+.good{margin-top:34px;text-align:center}
+.good h2{font-size:clamp(1.8rem,7vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.08}
+.good p{color:#C3D8DB;margin:12px auto 0;max-width:460px}
+.plan{margin:22px auto 0;max-width:460px;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:var(--grad);color:#03222A;text-align:left}
+.plan i{flex:0 0 42px;height:42px;border-radius:12px;background:#03222A;display:grid;place-items:center}
+.plan i svg{width:20px;height:20px;stroke:var(--aq);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.plan small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.plan b{font-size:17px;letter-spacing:-.02em;line-height:1.25}
+.good .btn{margin:22px auto 0}
+.sos{margin-top:26px;text-align:center;font-size:12.5px;color:var(--mut)}
+.rdock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;max-width:520px;margin:0 auto;transform:translateY(170%);transition:transform .5s var(--ease)}
+.rdock.on{transform:none}
+.rdock .btn{max-width:none;min-height:58px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 18px 40px -8px rgba(0,0,0,.7)}
+.res{padding-bottom:70px}
+noscript p{max-width:520px;margin:30vh auto 0;padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<div class="sea" aria-hidden="true">
+  <div class="waves">
+    <i style="--h:100%;--d:26s;--o:.35;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40 Q90 18 180 40 T360 40 T540 40 T720 40 V100 H0Z' fill='%231A5A70'/%3E%3C/svg%3E&quot;)"></i>
+    <i style="--h:66%;--d:17s;--o:.5;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40 Q90 14 180 40 T360 40 T540 40 T720 40 V100 H0Z' fill='%23114558'/%3E%3C/svg%3E&quot;)"></i>
+    <i style="--h:38%;--d:11s;--o:.8;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40 Q90 10 180 40 T360 40 T540 40 T720 40 V100 H0Z' fill='%23082C3B'/%3E%3C/svg%3E&quot;)"></i>
+  </div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45EBD8"/><stop offset="1" stop-color="#14B6CB"/></linearGradient><linearGradient id="gg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#45EBD8"/><stop offset=".55" stop-color="#FFB27A"/><stop offset="1" stop-color="#FF7F72"/></linearGradient></defs></svg>
+
+<header class="top">
+  <div class="bar">
+    <button class="back" id="back" type="button" aria-label="Voltar"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="logo" id="logo" href="index.html" aria-label="Vitae e Med"><svg viewBox="0 0 24 24" fill="none" stroke="#34E3D2" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="9" r="4.2"/><path d="M2 16c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0"/><path d="M2 20c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0" opacity=".55"/></svg>Vitae<b>&amp;</b>Med</a>
+    <div class="pwrap" id="pwrap" aria-hidden="true"><div class="pinfo"><span id="pnum">Pergunta 1 de 13</span><b id="ppct">0%</b></div><div class="ptrack"><div class="pfill" id="pfill"></div></div></div>
+  </div>
+</header>
+
+<main class="app" id="app" aria-live="polite"></main>
+<noscript><p>Pra fazer o teste, ative o JavaScript do seu navegador.</p></noscript>
+
+<script>
+{
+'use strict';
+/* ======================================================
+   CONFIGURAÇÃO
+   ====================================================== */
+const SALES_URL = 'vendas.html';   // página de vendas (R$67)
+const DOCTOR = 'Dr. Vitor Emanuel Graniska Tawming';
+const CRM = 'CRM/SC 35330';
+const PHOTO = 'data:image/jpeg;base64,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';
+
+/* ====================================================== */
+const app = document.getElementById('app');
+const $ = (s, c = document) => c.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const buzz = p => { try { navigator.vibrate && navigator.vibrate(p); } catch (e) {} };
+const ARROW = '<svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const FREQ = ['Nunca ou quase nunca', 'Alguns dias', 'Mais da metade dos dias', 'Quase todos os dias'];
+
+/* perguntas: "freq" soma pontos na área indicada */
+const QS = [
+  { id: 'mente', t: 'Como está a sua mente na maior parte do dia?', hint: 'Escolha a que mais parece com você.',
+    o: [['Acelerada, pulando de um pensamento pro outro', 'pensamentos'], ['Presa no que pode dar errado', 'preocupacoes'], ['Cansada, mas sem conseguir desligar', 'sono'], ['Tensa: sinto mais no corpo do que na cabeça', 'corpo']] },
+  { id: 'f1', freq: 'corpo', t: 'Nas últimas duas semanas, com que frequência você se sentiu no limite, com os nervos à flor da pele?' },
+  { id: 'f2', freq: 'preocupacoes', t: 'Com que frequência você não conseguiu parar ou controlar as preocupações?' },
+  { id: 'f3', freq: 'pensamentos', t: 'Com que frequência você ficou repassando conversas e situações na cabeça?' },
+  { id: 'f4', freq: 'sono', t: 'Com que frequência você demorou pra dormir ou acordou de madrugada pensando?' },
+  { pause: 'respira' },
+  { id: 'f5', freq: 'corpo', t: 'Com que frequência sentiu o corpo tenso: ombros, mandíbula ou aperto no peito?' },
+  { id: 'f6', freq: 'preocupacoes', t: 'Com que frequência sentiu que algo ruim podia acontecer a qualquer momento?' },
+  { id: 'f7', freq: 'sono', t: 'Com que frequência acordou cansado(a), mesmo depois de uma noite inteira?' },
+  { id: 'f8', freq: 'rotina', t: 'Com que frequência você evitou ou adiou coisas por causa da ansiedade?' },
+  { pause: 'fato' },
+  { id: 'gatilho', t: 'O que mais tem alimentado a sua ansiedade?',
+    o: [['Trabalho, cobranças e prazos', 'trabalho'], ['Relacionamentos e família', 'relacoes'], ['Dinheiro e o futuro', 'futuro'], ['Saúde, a minha ou de alguém', 'saude'], ['Não sei dizer, ela simplesmente aparece', 'nada']] },
+  { id: 'tempo', t: 'Há quanto tempo você se sente assim?',
+    o: [['Menos de um mês', 'm1'], ['De um a seis meses', 'm6'], ['De seis meses a dois anos', 'a2'], ['Mais de dois anos', 'a2+']] },
+  { id: 'impacto', t: 'O quanto isso atrapalha a sua vida hoje?',
+    o: [['Quase nada', 0], ['Um pouco', 1], ['Bastante', 2], ['Muito, todos os dias', 3]] },
+  { id: 'tentou', t: 'O que você já tentou pra lidar com isso?',
+    o: [['Nada ainda', 'nada'], ['Vídeos e dicas soltas na internet', 'internet'], ['Terapia ou medicação', 'tratamento'], ['Várias coisas, mas nada se manteve', 'varias']] },
+  { name: true }
+];
+const TOTAL = QS.filter(q => q.id).length;
+
+/* perfis: o nome da ansiedade */
+const PERFIS = {
+  pensamentos: { nome: 'Mente Sentinela', art: 'a', slug: 'sentinela', tag: 'Sua mente virou um vigia que não tira folga.',
+    txt: ['Ela escaneia tudo, repassa conversas e tenta prever problemas antes que aconteçam. Por fora você funciona. Por dentro, o barulho não para.', 'Não é fraqueza. É um sistema de proteção trabalhando demais, e ele pode ser ensinado a desacelerar.'],
+    plano: 'Técnicas pra desacelerar o pensamento' },
+  preocupacoes: { nome: 'Ciclo da Antecipação', art: 'o', slug: 'antecipacao', tag: 'Você vive o amanhã antes dele chegar.',
+    txt: ['A cabeça ensaia cenários ruins como se pudesse evitar todos eles. O resultado: o presente fica sem espaço e o cansaço vem antes do problema.', 'Esse ciclo tem começo, meio e fim. E dá pra aprender a interromper.'],
+    plano: 'Como quebrar o ciclo do "e se..."' },
+  sono: { nome: 'Noite em Alerta', art: 'a', slug: 'noite', tag: 'O cansaço chega, mas o descanso não.',
+    txt: ['Quando tudo silencia, a mente acelera. E o dia seguinte já começa com a bateria pela metade, o que deixa a ansiedade ainda mais forte.', 'Quando o descanso volta, o resto fica mais leve. Esse é o seu ponto de partida.'],
+    plano: 'Rotina de desaceleração pra noite' },
+  corpo: { nome: 'Corpo em Alarme', art: 'o', slug: 'corpo', tag: 'Seu corpo sente antes da sua cabeça perceber.',
+    txt: ['Aperto no peito, ombros duros, estômago revirado. É o alarme do corpo tocando, muitas vezes sem um perigo real por perto.', 'O corpo aprendeu a ficar em alerta. E ele também pode aprender a voltar pro modo calmo.'],
+    plano: 'Respiração e técnicas pro corpo' }
+};
+const GATILHO = {
+  trabalho: 'Cobranças e prazos estão mantendo o seu alarme ligado.',
+  relacoes: 'As relações, que deviam ser porto seguro, estão pesando.',
+  futuro: 'O medo do amanhã, de dinheiro e de planos, está ocupando o seu hoje.',
+  saude: 'A preocupação com a saúde, a sua ou de quem você ama, está no centro.',
+  nada: 'Ela aparece sem motivo claro, e isso costuma assustar ainda mais. Mas tem explicação.'
+};
+const TEMPO = {
+  m1: 'Começou há pouco tempo. Cuidar agora é o melhor momento.',
+  m6: 'Já são meses. Corpo e mente começam a se acostumar com o alarme ligado.',
+  a2: 'Tempo demais com o alarme ligado. Isso desgasta.',
+  'a2+': 'Mais de dois anos carregando isso. Você não precisa continuar sem apoio.'
+};
+const TENTOU = {
+  nada: 'Você ainda não tentou nada estruturado. Isso é bom: dá pra começar do jeito certo.',
+  internet: 'Dicas soltas ajudam na hora, mas sem um caminho a ansiedade volta.',
+  tratamento: 'Continue com o seu acompanhamento. O Ansiedade Zero pode caminhar junto, como apoio no dia a dia.',
+  varias: 'Você já tentou várias coisas e nada se manteve. Falta um caminho com começo, meio e rotina.'
+};
+const AREAS = [['pensamentos', 'Pensamentos'], ['preocupacoes', 'Preocupações'], ['sono', 'Sono'], ['corpo', 'Corpo'], ['rotina', 'Rotina']];
+
+/* estado */
+let A = {}, i = -1, hist = [], nome = '';
+try { const s = JSON.parse(sessionStorage.getItem('az_quiz') || 'null'); if (s && s.A) { A = s.A; nome = s.nome || ''; } } catch (e) {}
+const save = () => { try { sessionStorage.setItem('az_quiz', JSON.stringify({ A, nome })); } catch (e) {} };
+
+/* interface */
+const back = $('#back'), logo = $('#logo'), pwrap = $('#pwrap'), pnum = $('#pnum'), ppct = $('#ppct'), pfill = $('#pfill');
+function progress() {
+  const q = QS[i];
+  const inQuiz = i >= 0 && i < QS.length;
+  pwrap.classList.toggle('on', inQuiz); logo.classList.toggle('hide', inQuiz); back.classList.toggle('on', inQuiz);
+  if (!inQuiz) return;
+  const done = QS.slice(0, i).filter(x => x.id).length;
+  const n = q.id ? done + 1 : done;
+  const pct = Math.round(done / TOTAL * 100);
+  pnum.textContent = q.id ? `Pergunta ${n} de ${TOTAL}` : q.name ? 'Quase lá' : 'Uma pausa';
+  ppct.textContent = pct + '%';
+  pfill.style.width = pct + '%';
+}
+function show(html, cls) {
+  const old = app.firstElementChild;
+  const put = () => { app.innerHTML = `<section class="scr ${cls}">${html}</section>`; scrollTo(0, 0); const f = app.querySelector('h1,h2'); if (f) { f.setAttribute('tabindex', '-1'); f.focus({ preventScroll: true }); } };
+  if (old) { old.classList.add('out'); setTimeout(put, 220); } else put();
+}
+function go(n) { if (i >= 0) hist.push(i); i = n; render(); }
+back.addEventListener('click', () => { if (!hist.length) { i = -1; render(); return; } i = hist.pop(); render(); });
+
+function render() {
+  progress();
+  if (i < 0) return intro();
+  if (i >= QS.length) return loading();
+  const q = QS[i];
+  if (q.pause === 'respira') return pauseBreath();
+  if (q.pause === 'fato') return pauseFact();
+  if (q.name) return askName();
+  const opts = q.freq
+    ? FREQ.map((l, k) => `<button class="opt${A[q.id] === k ? ' sel' : ''}" type="button" data-v="${k}" style="--i:${k}"><span class="lv">${[0, 1, 2, 3].map(j => `<span class="${j <= k ? 'on' : ''}"></span>`).join('')}</span>${l}</button>`).join('')
+    : q.o.map(([l, v], k) => `<button class="opt${A[q.id] === v ? ' sel' : ''}" type="button" data-v="${k}" style="--i:${k}"><span class="k">${'ABCDE'[k]}</span>${l}</button>`).join('');
+  show(`<p class="eye">${q.freq ? 'Últimas duas semanas' : 'Sobre você'}</p><h2>${q.t}</h2>${q.hint ? `<p class="hint">${q.hint}</p>` : ''}<div class="opts">${opts}</div><p class="qfoot">Suas respostas ficam só neste aparelho.</p>`, 'q');
+  setTimeout(() => app.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    const k = +b.dataset.v;
+    A[q.id] = q.freq ? k : q.o[k][1];
+    save(); buzz(8);
+    app.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b));
+    setTimeout(() => go(i + 1), 320);
+  })), 240);
+}
+
+function intro() {
+  show(`<span class="badge"><b>Teste gratuito</b> 3 minutos</span>
+    <h1>Vamos descobrir o <span class="hl">nome da sua ansiedade.</span></h1>
+    <p class="lead">São ${TOTAL} perguntas rápidas. Responda pensando nas últimas duas semanas, sem pensar demais.</p>
+    <ul class="areas"><li>Pensamentos</li><li>Preocupações</li><li>Sono</li><li>Corpo</li><li>Rotina</li></ul>
+    <button class="btn go" type="button" id="start">Começar meu teste <i>${ARROW}</i></button>
+    <p class="micro">Não é diagnóstico. É um primeiro passo pra entender o que você sente.</p>
+    <div class="doc"><img src="${PHOTO}" alt="" width="46" height="46"><span><b>${DOCTOR}</b><span>${CRM} · já viveu a ansiedade e superou</span></span></div>`, 'intro');
+  setTimeout(() => $('#start').addEventListener('click', () => { buzz(10); hist = []; go(0); }), 240);
+}
+
+function pauseBreath() {
+  show(`<p class="eye" style="justify-content:center">Uma pausa</p><h2>Solta os ombros.<br><span class="hl">Respira com a onda.</span></h2>
+    <p>Você está indo bem. Antes de seguir, acompanhe a esfera: inspire quando ela crescer, solte quando ela diminuir.</p>
+    <div class="blob" id="blob">Inspire</div>
+    <button class="btn" type="button" id="cont">Continuar <i>${ARROW}</i></button>`, 'pause');
+  setTimeout(() => {
+    const b = $('#blob'); let k = 0;
+    const tm = setInterval(() => { if (!document.body.contains(b)) return clearInterval(tm); k++; b.textContent = k % 2 ? 'Solte' : 'Inspire'; }, 4000);
+    $('#cont').addEventListener('click', () => { clearInterval(tm); go(i + 1); });
+  }, 240);
+}
+function pauseFact() {
+  show(`<p class="eye" style="justify-content:center">Você não está só</p><h2>Até o médico que criou esse teste <span class="hl">já esteve aí.</span></h2>
+    <div class="drq"><img src="${PHOTO}" alt="" width="56" height="56"><span><q>Eu sei como pesa. Eu vivi a ansiedade por dentro, e superei.</q><small>${DOCTOR}, ${CRM}</small></span></div>
+    <div class="fact">O Brasil está entre os países com mais casos de ansiedade no mundo, segundo a Organização Mundial da Saúde.<small>Sentir isso não te faz fraco(a). Te faz humano(a).</small></div>
+    <button class="btn" type="button" id="cont" style="margin:30px auto 0">Faltam só 4 perguntas <i>${ARROW}</i></button>`, 'pause');
+  setTimeout(() => $('#cont').addEventListener('click', () => go(i + 1)), 240);
+}
+function askName() {
+  show(`<p class="eye">Último passo</p><h2>Como você quer ser <span class="hl">chamado(a)?</span></h2><p class="hint">Assim o seu resultado fica do seu jeito. É opcional.</p>
+    <form id="nf" autocomplete="on"><input id="nm" name="given-name" autocomplete="given-name" maxlength="30" placeholder="Seu primeiro nome" value="${esc(nome)}"><button class="btn" type="submit">Ver meu resultado <i>${ARROW}</i></button></form>
+    <button class="skip" type="button" id="skip">Pular e ver o resultado</button>`, 'q name');
+  setTimeout(() => {
+    $('#nf').addEventListener('submit', e => { e.preventDefault(); nome = $('#nm').value.trim().split(/\s+/)[0] || ''; save(); go(i + 1); });
+    $('#skip').addEventListener('click', () => { nome = ''; save(); go(i + 1); });
+  }, 240);
+}
+
+/* cálculo */
+function calc() {
+  const sc = { pensamentos: 0, preocupacoes: 0, sono: 0, corpo: 0, rotina: 0 }, mx = { pensamentos: 0, preocupacoes: 0, sono: 0, corpo: 0, rotina: 0 };
+  QS.forEach(q => { if (q.freq) { sc[q.freq] += A[q.id] || 0; mx[q.freq] += 3; } });
+  const imp = +A.impacto || 0;
+  sc.rotina += imp; mx.rotina += 3;
+  sc.pensamentos += A.mente === 'pensamentos' ? 2 : 0; mx.pensamentos += 2;
+  const pct = {}; AREAS.forEach(([k]) => pct[k] = Math.round(sc[k] / (mx[k] || 1) * 100));
+  const bonus = k => (A.mente === k ? 8 : 0);
+  const cands = ['pensamentos', 'preocupacoes', 'sono', 'corpo'];
+  const top = cands.reduce((b, k) => (pct[k] + bonus(k) > pct[b] + bonus(b) ? k : b), A.mente && cands.includes(A.mente) ? A.mente : 'pensamentos');
+  const total = QS.reduce((s, q) => s + (q.freq ? (A[q.id] || 0) : 0), 0) + imp; // 0..27
+  const nivel = total >= 17 ? 'elevado' : total >= 9 ? 'moderado' : 'leve';
+  return { pct, top, total, nivel };
+}
+
+function loading() {
+  progress();
+  show(`<div class="ring"><svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="44"/><circle class="p" id="rp" cx="50" cy="50" r="44" stroke-dasharray="276.5" stroke-dashoffset="276.5"/></svg><b id="rn">0%</b></div>
+    <h2>Analisando suas respostas</h2>
+    <ul class="steps">${['Seus pensamentos', 'Suas preocupações', 'Seu sono', 'Os sinais do corpo', 'O que alimenta a sua ansiedade'].map(s => `<li><i>${CHECK}</i>${s}</li>`).join('')}</ul>`, 'load');
+  const T = 5200, t0 = performance.now();
+  const tick = now => {
+    const rp = $('#rp'); if (!rp) return;
+    const p = Math.min(1, (now - t0) / T), e = 1 - Math.pow(1 - p, 2.2);
+    rp.setAttribute('stroke-dashoffset', (276.5 * (1 - e)).toFixed(1));
+    $('#rn').textContent = Math.round(e * 100) + '%';
+    app.querySelectorAll('.steps li').forEach((li, k) => li.classList.toggle('ok', e > (k + 1) / 5.4));
+    if (p < 1) requestAnimationFrame(tick); else setTimeout(result, 450);
+  };
+  setTimeout(() => requestAnimationFrame(tick), 260);
+}
+
+function result() {
+  const r = calc(), P = PERFIS[r.top];
+  const lv = { leve: ['Leve', '#34E3D2', .22], moderado: ['Moderado', '#FFB27A', .56], elevado: ['Elevado', '#FF7F72', .86] }[r.nivel];
+  const ang = -90 + Math.min(.97, lv[2] + (r.total % 9) / 90) * 180;
+  const nm = nome ? `${esc(nome)}, a sua` : 'A sua';
+  try { sessionStorage.setItem('az_res', JSON.stringify({ nome, perfil: P.slug, nomePerfil: P.nome, nivel: r.nivel, plano: P.plano, pct: r.pct, gatilho: A.gatilho })); } catch (e) {}
+  const u = new URL(SALES_URL, location.href);
+  new URLSearchParams(location.search).forEach((v, k) => u.searchParams.set(k, v));
+  u.searchParams.set('perfil', P.slug); u.searchParams.set('nivel', r.nivel);
+  const care = r.nivel === 'elevado'
+    ? `<div class="care">Pelas suas respostas, vale também conversar com um profissional de saúde. O Ansiedade Zero pode caminhar junto, mas não substitui acompanhamento.</div>` : '';
+  show(`<p class="who">${nm} ansiedade tem um nome:</p>
+    <h1><span class="hl">${P.nome}</span></h1>
+    <p class="tag">${P.tag}</p>
+    <div class="box" style="animation-delay:.15s"><h3>Nível dos seus sinais</h3>
+      <div class="gauge"><svg viewBox="0 0 132 76"><path d="M10 66a56 56 0 0 1 112 0" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="12" stroke-linecap="round"/><path d="M10 66a56 56 0 0 1 112 0" fill="none" stroke="url(#gg)" stroke-width="12" stroke-linecap="round"/><g id="needle" style="transform-origin:66px 66px;transform:rotate(-90deg);transition:transform 1.4s cubic-bezier(.16,1,.3,1)"><line x1="66" y1="66" x2="66" y2="20" stroke="#EAF7F6" stroke-width="3.5" stroke-linecap="round"/></g><circle cx="66" cy="66" r="7" fill="#EAF7F6"/></svg>
+      <div class="lvl" style="color:${lv[1]}">${lv[0]}<small>${r.nivel === 'leve' ? 'Os sinais estão presentes, mas ainda leves.' : r.nivel === 'moderado' ? 'Os sinais já estão pesando no seu dia a dia.' : 'Os sinais estão altos e frequentes.'}</small></div></div></div>
+    <div class="box" style="animation-delay:.25s"><h3>Seu mapa</h3><div class="rows">${AREAS.map(([k, l]) => `<div class="row"><span>${l}</span><div class="tr"><div class="fl${r.pct[k] >= 60 ? ' hi' : ''}" data-w="${r.pct[k]}"></div></div><em>${r.pct[k]}%</em></div>`).join('')}</div></div>
+    <div class="box" style="animation-delay:.35s"><h3>O que isso quer dizer</h3>${P.txt.map(t => `<p>${t}</p>`).join('')}</div>
+    <div class="box" style="animation-delay:.45s"><h3>Por que isso está acontecendo</h3><p class="big">${GATILHO[A.gatilho] || GATILHO.nada}</p><p>${TEMPO[A.tempo] || ''}</p><p>${TENTOU[A.tentou] || ''}</p></div>
+    <div class="no"><h3>O que não resolve ${P.art} ${P.nome}</h3><ul><li>Chá de camomila</li><li>Vídeo no YouTube</li><li>"Pensa positivo"</li><li>Frase motivacional</li></ul><p>Ajuda na hora. Depois o alarme volta a tocar.</p></div>
+    ${care}
+    <div class="good"><h2>Agora você sabe o nome. <span class="hl">Falta o método.</span></h2>
+      <p>O Ansiedade Zero é o método do Dr. Vitor: TCC, respiração e sono, num passo a passo simples. Feito por um médico que já esteve exatamente onde você está.</p>
+      <div class="drq"><img src="${PHOTO}" alt="" width="56" height="56"><span><q>Eu não criei esse método só como médico. Criei como alguém que já esteve no seu lugar.</q><small>${DOCTOR}, ${CRM}</small></span></div>
+      <div class="plan"><i><svg viewBox="0 0 24 24"><path d="M2 12c2.5-2.5 4.5-2.5 7 0s4.5 2.5 7 0 4.5-2.5 6 0"/></svg></i><span><small>O seu plano começa por</small><b>${P.plano}</b></span></div>
+      <a class="btn" id="toSales" href="${esc(u.href)}">Quero meu plano agora <i>${ARROW}</i></a>
+      <p class="micro">Não é diagnóstico. Resultado baseado nas suas respostas.</p></div>
+    <p class="sos">Se em algum momento ficar pesado demais, ligue 188. O CVV atende 24 horas, de graça.</p>`, 'res');
+  buzz([10, 60, 10]);
+  setTimeout(() => {
+    const nd = $('#needle'); if (nd) nd.style.transform = `rotate(${ang}deg)`;
+    app.querySelectorAll('.fl').forEach(f => f.style.width = f.dataset.w + '%');
+    const old = $('#rdock'); if (old) old.remove();
+    document.body.insertAdjacentHTML('beforeend', `<div class="rdock" id="rdock"><a class="btn" href="${esc(u.href)}">Quero meu plano agora <i>${ARROW}</i></a></div>`);
+    const dock = $('#rdock'), main = $('#toSales');
+    const upd = () => { if (!document.body.contains(main)) return dock.classList.remove('on'); const r = main.getBoundingClientRect(); dock.classList.toggle('on', scrollY > 260 && (r.top > innerHeight || r.bottom < 0)); };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }, 700);
+}
+
+render();
+}
+</script>
+</body>
+</html>
